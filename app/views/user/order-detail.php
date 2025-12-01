@@ -62,5 +62,7 @@
             <a href="orders.php">← Quay lại danh sách đơn hàng</a>
         </div>
     </div>
+    <?php require __DIR__ . '/../partials/footer_contact.php'; ?>
+    <?php require __DIR__ . '/../partials/zalo_widget.php'; ?>
 </body>
 </html>

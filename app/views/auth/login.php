@@ -28,5 +28,7 @@
         <p>Chưa có tài khoản? <a href="register.php">Đăng ký</a></p>
         <p><a href="index.php">← Về trang chủ</a></p>
     </div>
+    <?php require __DIR__ . '/../partials/footer_contact.php'; ?>
+    <?php require __DIR__ . '/../partials/zalo_widget.php'; ?>
 </body>
 </html>

@@ -32,5 +32,7 @@
         <p>Đã có tài khoản? <a href="login.php">Đăng nhập</a></p>
         <p><a href="index.php">← Về trang chủ</a></p>
     </div>
+    <?php require __DIR__ . '/../partials/footer_contact.php'; ?>
+    <?php require __DIR__ . '/../partials/zalo_widget.php'; ?>
 </body>
 </html>

@@ -123,9 +123,7 @@ $include_view = null; // no separate include needed
         </section>
     </main>
 
-    <footer class="site-footer">
-        <p>&copy; NoelBoutique - Mùa Giáng Sinh</p>
-        <p>Theme: Custom demo</p>
-    </footer>
+        <?php require __DIR__ . '/../partials/footer_contact.php'; ?>
+        <?php require __DIR__ . '/../partials/zalo_widget.php'; ?>
 </body>
 </html>

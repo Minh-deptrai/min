@@ -59,5 +59,7 @@
             </div>
         <?php endif; ?>
     </div>
+    <?php require __DIR__ . '/../partials/footer_contact.php'; ?>
+    <?php require __DIR__ . '/../partials/zalo_widget.php'; ?>
 </body>
 </html>
